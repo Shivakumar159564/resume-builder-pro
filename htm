@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder Pro</title>
+
+```
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+```
+
+</head>
+
+<body>
+
+```
+<div class="container">
+
+    <!-- LEFT SIDE FORM -->
+
+    <div class="form-section">
+
+        <h2>
+            <i class="fas fa-file-alt"></i>
+            Resume Builder Pro
+        </h2>
+
+        <input type="file" id="photo" accept="image/*">
+
+        <input type="text" id="name" placeholder="Full Name">
+
+        <input type="text" id="title" placeholder="Professional Title">
+
+        <input type="email" id="email" placeholder="Email">
+
+        <input type="text" id="phone" placeholder="Phone Number">
+
+        <input type="text" id="address" placeholder="Address">
+
+        <textarea id="summary"
+            placeholder="Professional Summary"></textarea>
+
+        <textarea id="education"
+            placeholder="Education"></textarea>
+
+        <textarea id="experience"
+            placeholder="Work Experience"></textarea>
+
+        <textarea id="projects"
+            placeholder="Projects"></textarea>
+
+        <textarea id="skills"
+            placeholder="Skills (comma separated)"></textarea>
+
+        <textarea id="languages"
+            placeholder="Languages (comma separated)"></textarea>
+
+        <select id="templateSelect">
+
+            <option value="professional">
+                Professional
+            </option>
+
+            <option value="ats">
+                ATS Friendly
+            </option>
+
+            <option value="creative">
+                Creative
+            </option>
+
+            <option value="corporate">
+                Corporate
+            </option>
+
+            <option value="minimal">
+                Minimal
+            </option>
+
+            <option value="executive">
+                Executive
+            </option>
+
+        </select>
+
+        <button onclick="toggleDarkMode()">
+            🌙 Dark Mode
+        </button>
+
+        <button onclick="generateAISummary()">
+            🤖 AI Summary
+        </button>
+
+        <button onclick="generateResume()">
+            Generate Resume
+        </button>
+
+        <button onclick="downloadPDF()">
+            📄 Download PDF
+        </button>
+
+    </div>
+
+    <!-- RIGHT SIDE RESUME -->
+
+    <div class="resume-section professional" id="resume">
+
+        <div class="resume-header">
+
+            <img id="profilePreview"
+                src="https://via.placeholder.com/150">
+
+            <h1 id="rName">
+                Your Name
+            </h1>
+
+            <h2 id="rTitle">
+                Professional Title
+            </h2>
+
+        </div>
+
+        <div class="contact">
+
+            <p id="rEmail"></p>
+
+            <p id="rPhone"></p>
+
+            <p id="rAddress"></p>
+
+        </div>
+
+        <h3>Profile</h3>
+        <p id="rSummary"></p>
+
+        <h3>Education</h3>
+        <p id="rEducation"></p>
+
+        <h3>Experience</h3>
+        <p id="rExperience"></p>
+
+        <h3>Projects</h3>
+        <p id="rProjects"></p>
+
+        <h3>Skills</h3>
+        <ul id="rSkills"></ul>
+
+        <h3>Languages</h3>
+        <ul id="rLanguages"></ul>
+
+    </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<script src="script.js"></script>
+```
+
+</body>
+
+</html>
